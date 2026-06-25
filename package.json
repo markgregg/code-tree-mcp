@@ -1,0 +1,48 @@
+{
+  "name": "code-tree-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that builds a code-tree database for JavaScript/TypeScript, Java, and Python",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "code-tree-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "mcp",
+    "typescript",
+    "code-tree",
+    "indexer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.29.7",
+    "@lezer/common": "^1.5.2",
+    "@lezer/python": "^1.1.19",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^12.11.1",
+    "chokidar": "^5.0.0",
+    "fast-glob": "^3.3.3",
+    "java-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.9",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.33",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^2.1.8"
+  }
+}
